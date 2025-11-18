@@ -26,3 +26,4 @@ This project simulates a simplified Solar System using **WebGL** via **Three.js*
    ```bash
    git clone https://github.com/your-username/solar-system-threejs.git
 # Solar_system
+# Solar_system
